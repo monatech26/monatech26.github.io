@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MoNa Tech | Web Design & Digital Solutions</title>
+
+<meta name="description" content="MoNa Tech builds modern websites, booking systems, and digital solutions for businesses in Kenya.">
+<meta name="keywords" content="Web Design Kenya, Business Websites, Nakuru Tech, MoNa Tech">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#0f0f0f;color:white;}
+
+/* NAV */
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 10%;
+background:#111;
+position:sticky;
+top:0;
+}
+nav h1{color:#00ffd5;}
+nav a{color:white;margin-left:20px;text-decoration:none;}
+
+/* HERO */
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url('https://images.unsplash.com/photo-1519389950473-47ba0277781c');
+background-size:cover;
+}
+.hero h2{font-size:3rem;}
+.hero p{margin-top:10px;color:#ccc;}
+.btn{
+margin-top:20px;
+padding:12px 25px;
+background:#00ffd5;
+border:none;
+cursor:pointer;
+}
+
+/* SECTION */
+.section{padding:60px 10%;}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1a1a1a;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+.card:hover{transform:translateY(-10px);}
+
+/* PROJECTS */
+.project img{
+width:100%;
+border-radius:10px;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+background:#111;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<h1>MoNa Tech</h1>
+<div>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h2>We Build Websites That Bring You Clients</h2>
+<p>Modern • Fast • Professional</p>
+
+<a href="https://wa.me/254743327346">
+<button class="btn">Get a Website</button>
+</a>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+<h2>Our Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Business Websites</h3>
+<p>Professional websites that attract customers and increase trust.</p>
+</div>
+
+<div class="card">
+<h3>Booking Systems</h3>
+<p>Allow customers to book services directly from your website.</p>
+</div>
+
+<div class="card">
+<h3>Online Stores</h3>
+<p>Sell your products online with modern e-commerce solutions.</p>
+</div>
+
+<div class="card">
+<h3>Digital Branding</h3>
+<p>Logos, posters, and social media designs that stand out.</p>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+<h2>Our Work</h2>
+
+<div class="grid">
+
+<div class="project card">
+<h3>Brian Interior 254</h3>
+<p>Modern interior design website with booking system and WhatsApp integration.</p>
+<a href="https://moosemusa.github.io/Brian-Interior-254-Design-/">View Project</a>
+</div>
+
+<div class="project card">
+<h3>Kupika Drive</h3>
+<p>Restaurant and food ordering website with premium UI.</p>
+<a href="https://moosemusa.github.io/Kupika-drive-3-ed/">View Project</a>
+</div>
+
+</div>
+</section>
+
+<!-- WHY US -->
+<section class="section">
+<h2>Why Choose Us</h2>
+
+<div class="grid">
+<div class="card">✔ Fast Delivery</div>
+<div class="card">✔ Mobile Friendly</div>
+<div class="card">✔ Affordable Pricing</div>
+<div class="card">✔ Ongoing Support</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+<h2>Start Your Project</h2>
+
+<p>Call / WhatsApp: 0743327346</p>
+
+<a href="https://wa.me/254743327346">
+<button class="btn">Chat on WhatsApp</button>
+</a>
+
+</section>
+
+<footer>
+<p>© 2026 MoNa Tech</p>
+</footer>
+
+</body>
+  </html>
